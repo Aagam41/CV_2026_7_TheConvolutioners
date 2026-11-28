@@ -15,10 +15,10 @@ This project tackles **small-object detection and multi-object tracking** in UAV
 
 | File | Pipeline | Observation |
 |------|----------|-------------|
-| `01_yolov8n_botsort.mp4` | YOLOv8n + BotSort | Baseline; cannot identify small objects. |
-| `02_yolo11_botsort.mp4` | YOLO11 + BotSort | Better detection, still misses small targets. |
-| `03_yolo11_sahi_botsort.mp4` | YOLO11 + SAHI + BotSort | SAHI helps small objects, but tracking is bad/unstable. |
-| `04_yolo11_sahi_botsort_siamese.mp4` | YOLO11 + SAHI + BotSort + Siamese | Best tracking; fewer ID switches. |
+| `01_botsort_baseline.mp4` | YOLOv8n + BotSort | Baseline; cannot identify small objects. |
+| `02_normal_yolo.mp4` | YOLO11 + BotSort | Better detection, still misses small targets. |
+| `03_sahi_improved.mp4` | YOLO11 + SAHI + BotSort | SAHI helps small objects, but tracking is bad/unstable. |
+| `04_our_ml_pipeline.mp4` | YOLO11 + SAHI + BotSort + Siamese | Best tracking; fewer ID switches. |
 
 ## Code (`code/`)
 
