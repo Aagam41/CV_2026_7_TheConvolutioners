@@ -1,8 +1,6 @@
-# CV 2026 – 7: The Convolutioners
+# Small-Object Detection and Tracking in UAV (VisDrone) Videos
 
-**Small-Object Detection and Tracking in UAV (VisDrone) Videos**
-
-Course project for **CSE 641 – Computer Vision**, Ahmedabad University (M.Tech CSE, 2025–2027). Team: **The Convolutioners** (Group 7). Author: Aagam Sheth (AU2544006).
+**CV 2026 – 7: The Convolutioners** · CSE 641 (Computer Vision) · Ahmedabad University · M.Tech CSE (2025–2027). Author: Aagam Sheth (AU2544006).
 
 ## Overview
 
