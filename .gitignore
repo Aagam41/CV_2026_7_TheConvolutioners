@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+venv/
+.venv/
+env/
+
+# Model weights & datasets (not tracked)
+*.pt
+*.pth
+*.zip
+dataset/
+resources/detectors/
+crops/
+runs/
+eval_*/
+*.csv
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
