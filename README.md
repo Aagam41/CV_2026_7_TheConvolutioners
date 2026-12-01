@@ -58,3 +58,7 @@ VisDrone (UAV detection & tracking) — download from the official VisDrone repo
 ## License
 
 See `LICENSE`. Code released for academic/research use.
+
+## Authors
+- Aagam Sheth
+- Mahima Parekh
