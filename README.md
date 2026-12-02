@@ -62,4 +62,38 @@ See `LICENSE`. Code released for academic/research use.
 ## Contributors
 
 <!-- readme: collaborators,contributors -start -->
+<table>
+	<tbody>
+		<tr>
+            <td align="center">
+                <a href="https://github.com/Aagam41">
+                    <img src="https://avatars.githubusercontent.com/u/58718250?v=4" width="100;" alt="Aagam41"/>
+                    <br />
+                    <sub><b>Aagam41</b></sub>
+                </a>
+            </td>
+            <td align="center">
+                <a href="https://github.com/KhevanT">
+                    <img src="https://avatars.githubusercontent.com/u/65601486?v=4" width="100;" alt="KhevanT"/>
+                    <br />
+                    <sub><b>KhevanT</b></sub>
+                </a>
+            </td>
+            <td align="center">
+                <a href="https://github.com/mahimaparekh">
+                    <img src="https://avatars.githubusercontent.com/u/68003035?v=4" width="100;" alt="mahimaparekh"/>
+                    <br />
+                    <sub><b>mahimaparekh</b></sub>
+                </a>
+            </td>
+            <td align="center">
+                <a href="https://github.com/ridh-08">
+                    <img src="https://avatars.githubusercontent.com/u/161461157?v=4" width="100;" alt="ridh-08"/>
+                    <br />
+                    <sub><b>ridh-08</b></sub>
+                </a>
+            </td>
+		</tr>
+	<tbody>
+</table>
 <!-- readme: collaborators,contributors -end -->
